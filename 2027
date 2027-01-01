@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Šťastný nový rok 2027</title>
+
+<style>
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle, #182848, #030712);
+    color: white;
+    font-family: Georgia, serif;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    padding: 25px;
+    max-width: 600px;
+}
+
+h1 {
+    font-size: clamp(32px, 7vw, 55px);
+    font-weight: normal;
+    font-style: italic;
+}
+
+.year {
+    font-size: clamp(90px, 24vw, 160px);
+    color: gold;
+    text-shadow: 0 0 30px #ffbf0077;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 15px orange; }
+    to { text-shadow: 0 0 45px gold; }
+}
+
+p {
+    font-size: 21px;
+    line-height: 1.6;
+}
+
+.signature {
+    color: gold;
+    font-size: 38px;
+    font-style: italic;
+}
+
+button {
+    background: transparent;
+    border: 1px solid gold;
+    color: gold;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background: gold;
+    color: black;
+}
+
+#secret {
+    display: none;
+    background: #001209;
+    border: 1px solid #00ff88;
+    border-radius: 15px;
+    padding: 20px;
+    margin-top: 25px;
+    color: #00ff88;
+    font-family: monospace;
+}
+
+.warning {
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.fireworks {
+    font-size: 45px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="fireworks">🎆 🥂 🎇</div>
+
+    <h1>Šťastný nový rok</h1>
+
+    <div class="year">2027</div>
+
+    <p>
+        Moji milí,<br><br>
+        do nového roku vám přeji především
+        pevné zdraví, hodně štěstí, lásky,
+        spokojenosti a rodinné pohody.
+        <br><br>
+        Ať je každý den plný radosti,
+        krásných okamžiků a důvodů k úsměvu.
+        <br><br>
+        Ať se vám splní všechna vaše přání! ❤️
+    </p>
+
+    <div class="signature">
+        Přeje Martin
+    </div>
+
+    <button onclick="showSecret(this)">
+        🔒 P. S. Otevřít tajný vzkaz
+    </button>
+
+    <div id="secret">
+
+        <h2>⚠️ HACKER DETECTED ⚠️</h2>
+
+        <p>
+            Právě jste si pustili
+            do telefonu hackera!
+            <br><br>
+            HAHAHA! 😂😂😂
+            <br><br>
+            Nebojte, jen si dělám srandu!
+        </p>
+
+        <hr>
+
+        <div class="warning">
+            ⚠️ Ale teď vážně…
+            <br><br>
+            I obyčejný QR kód, který
+            naskenujete v metru, autobuse
+            nebo kdekoliv na ulici,
+            může být dílem hackerů.
+            <br><br>
+            Dávejte si pozor, co skenujete
+            a jaké odkazy otevíráte.
+            <br><br>
+            <strong>
+                Myslete na to i v roce 2027! 🔐
+            </strong>
+            <br><br>
+           Ahoj
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+function showSecret(button) {
+    button.style.display = "none";
+
+    const secret = document.getElementById("secret");
+    secret.style.display = "block";
+
+    secret.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+}
+</script>
+
+</body>
+</html>
